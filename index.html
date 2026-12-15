@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator & Scanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>QR Code Generator</h1>
+
+        <input type="text" id="qrText"
+        placeholder="Enter text or URL">
+
+        <button onclick="generateQR()">
+            Generate QR Code
+        </button>
+
+        <div id="qrcode"></div>
+
+        <h2>QR Code Scanner</h2>
+
+        <div id="reader"></div>
+
+        <p id="result">Scan result appears here</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
